@@ -1,6 +1,6 @@
 # Hi, I'm Sushmitha 👋
 
-MS Computer Science student at San Jose State University (May 2026), with 2 years of software engineering experience at Fidelity Investments. I'm interested in AI/ML, data engineering, and backend/systems engineering and currently **open to SWE / AI-ML / Data Engineering / SRE roles**.
+Recent Computer Science graduate with a Master's degree from San Jose State University (May 2026), and 2 years of software engineering experience at Fidelity Investments. I'm interested in AI/ML, data engineering, and backend/systems engineering and currently **open to SWE / AI-ML / Data Engineering / SRE roles**.
 
 - 🎓 MS CS @ SJSU | B.E. CS (Gold Medalist) @ NIE Mysore
 - 💼 Ex-SWE @ Fidelity Investments: built full-stack features (MEAN stack), led a CI/CD migration to Jenkins, and set up observability dashboards + SLOs across 10+ microservices
