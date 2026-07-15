@@ -5,7 +5,7 @@ Recent Computer Science graduate with a Master's degree from San Jose State Univ
 - 🎓 MS CS @ SJSU | B.E. CS (Gold Medalist) @ NIE Mysore
 - 💼 Ex-SWE @ Fidelity Investments: built full-stack features (MEAN stack), led a CI/CD migration to Jenkins, and set up observability dashboards + SLOs across 10+ microservices
 - 🔭 Master's capstone project: LLM-powered investment research assistant
-- 🌱 Exploring knowledge graphs, RAG pipelines, applied ML, and data engineering in fintech usecase
+- 🌱 Exploring knowledge graphs, RAG pipelines, Model Context Protocol(MCP servers), and Agentic AI
 - 🏆 Accepted to Stanford TreeHacks 2026; 3rd place @ Cisco WebEx Hackathon (250 teams); semifinalist @ TiE University Pitchfest
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/sushmitha-chikkanayakanahalli-gopala-494b89176/) | [Email: sushmithacg.20@gmail.com]
 
