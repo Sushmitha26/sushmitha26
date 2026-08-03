@@ -85,6 +85,3 @@ Distributed MapReduce pipeline on Hadoop processing 500K+ records into structure
 **[Multimodal Sleep Stage Classification](#)**
 Signal processing pipeline for EEG and accelerometer data, exploring windowing strategies and feature engineering for sleep stage classification.
 
----
-
-⚡ Fun fact: I've moved across two continents and somehow still haven't lost a single pair of socks.
